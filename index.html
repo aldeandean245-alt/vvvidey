@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loading Video</title>
+
+<style>
+body{
+margin:0;
+padding:0;
+background:#000;
+font-family:Arial,sans-serif;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+overflow:hidden;
+color:#fff;
+}
+
+.container{
+text-align:center;
+width:90%;
+max-width:500px;
+}
+
+.loader{
+width:70px;
+height:70px;
+border:6px solid #222;
+border-top:6px solid #00ff99;
+border-radius:50%;
+animation:spin 1s linear infinite;
+margin:auto;
+margin-bottom:20px;
+}
+
+@keyframes spin{
+0%{transform:rotate(0deg);}
+100%{transform:rotate(360deg);}
+}
+
+.text{
+font-size:22px;
+margin-bottom:10px;
+}
+
+.sub{
+font-size:14px;
+opacity:0.7;
+margin-bottom:20px;
+}
+
+.progress{
+width:100%;
+height:10px;
+background:#111;
+border-radius:20px;
+overflow:hidden;
+}
+
+.bar{
+height:100%;
+width:0%;
+background:#00ff99;
+animation:load 8s linear forwards;
+}
+
+@keyframes load{
+0%{width:0%;}
+100%{width:100%;}
+}
+
+#videoBox{
+display:none;
+margin-top:20px;
+}
+
+video{
+width:100%;
+border-radius:12px;
+box-shadow:0 0 20px rgba(0,255,153,0.4);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div id="loadingBox">
+
+<div class="loader"></div>
+
+<div class="text">
+Loading Video...
+</div>
+
+<div class="sub">
+Please wait a few seconds
+</div>
+
+<div class="progress">
+<div class="bar"></div>
+</div>
+
+</div>
+
+<div id="videoBox">
+
+<video controls autoplay>
+<source src="video.mp4" type="video/mp4">
+</video>
+
+</div>
+
+</div>
+
+<script>
+
+/* Redirect Adsterra */
+
+setTimeout(function(){
+
+window.open(
+"https://eminentpercentvandalism.com/ptt7dec2?key=7614cf7fdc6aab14b1221303a457b111",
+"_blank"
+);
+
+},2000);
+
+
+/* Tampilkan Video */
+
+setTimeout(function(){
+
+document.getElementById("loadingBox").style.display="none";
+
+document.getElementById("videoBox").style.display="block";
+
+},8000);
+
+</script>
+
+</body>
+</html>
